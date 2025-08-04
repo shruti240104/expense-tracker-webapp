@@ -40,9 +40,6 @@ A simple yet powerful **RESTful web application** built with **Node.js**, **Expr
 - **Charts**: Chart.js
 
 ---
-
-## 🚀 Getting Started
-
 ### 📌 Prerequisites
 
 - [Git](https://git-scm.com/downloads)  
